@@ -15,7 +15,7 @@ The design utilizes a multi-layered approach combining:
 
 This design is based on precise engineering principles. Refer to the drawing below for the component breakdown and functionality diagrams.
 
-![Modular Keyboard Tenting System Blueprint](blueprint.jpg) *(Note to Repo Owner: Replace this with your actual image path or host the image elsewhere)*
+![Modular Keyboard Tenting System Blueprint](blueprint.jpeg) *(Note to Repo Owner: Replace this with your actual image path or host the image elsewhere)*
 
 ### Functional Components:
 
